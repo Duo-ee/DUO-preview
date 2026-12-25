@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1140" height="850" viewBox="0 0 1140 850" role="img" aria-label="DUO 1.9.6 dashboard and plan editor design concept, not device screenshots">
+<defs>
+  <linearGradient id="hero" x2="1" y2="1"><stop stop-color="#151e3a"/><stop offset="1" stop-color="#2a3a70"/></linearGradient>
+</defs>
+<rect width="1140" height="850" rx="30" fill="#e9edf5"/>
+<g font-family="Noto Sans CJK SC, sans-serif" fill="#17203a">
+  <text x="48" y="57" font-size="30" font-weight="600" letter-spacing="3">DUO</text>
+  <text x="153" y="56" font-size="23" font-weight="500">简约布局</text>
+  <text x="1092" y="55" text-anchor="end" font-size="14" fill="#59657c">1.9.6 · 设计示意，非真机截图</text>
+  <rect x="141" y="88" width="390" height="708" rx="32" fill="#f5f6fa" stroke="#d9deeb"/>
+  <rect x="609" y="88" width="390" height="708" rx="32" fill="#f5f6fa" stroke="#d9deeb"/>
+  <!-- Dashboard -->
+  <rect x="161" y="110" width="38" height="38" rx="10" fill="#20294a"/><circle cx="178" cy="129" r="10" fill="#e2e8ff"/><circle cx="185" cy="129" r="6" fill="#8d9ffe"/>
+  <text x="210" y="137" font-size="25" font-weight="600" letter-spacing="2">DUO</text>
+  <text x="511" y="135" text-anchor="end" font-size="14" fill="#4259c5">使用帮助</text>
+  <rect x="161" y="162" width="350" height="186" rx="22" fill="url(#hero)"/>
+  <text x="183" y="194" font-size="14" fill="#cbd5ff">下一次执行</text>
+  <text x="180" y="264" font-size="59" font-weight="300" fill="white">05:00</text>
+  <text x="183" y="294" font-size="14" fill="#e5eaff">晨间空调 · 明早 05:00</text>
+  <text x="183" y="325" font-size="13" fill="#cbd5ff">已启用 1 条计划</text>
+  <rect x="161" y="358" width="208" height="49" rx="13" fill="#4259c5"/><text x="265" y="389" text-anchor="middle" font-size="15" fill="white" font-weight="500">＋ 新建计划</text>
+  <rect x="377" y="358" width="134" height="49" rx="13" fill="#f0f2fa" stroke="#e2e6ef"/><text x="444" y="389" text-anchor="middle" font-size="14">暂停全部</text>
+  <text x="161" y="444" font-size="20" font-weight="600">我的计划</text>
+  <rect x="161" y="458" width="350" height="112" rx="18" fill="white" stroke="#e2e6ef"/>
+  <rect x="178" y="471" width="316" height="46" rx="12" fill="#f0f2fa"/>
+  <circle cx="194" cy="493" r="6" fill="none" stroke="#8792ab" stroke-width="1.6"/><path d="M199 498l5 5" stroke="#8792ab" stroke-width="1.6"/>
+  <text x="214" y="499" fill="#8994a8" font-size="13">搜索名称、设备、时间</text>
+  <text x="181" y="540" font-size="11" fill="#59657c">筛选</text><text x="181" y="558" font-size="13">全部计划　⌄</text>
+  <text x="348" y="540" font-size="11" fill="#59657c">排序</text><text x="348" y="558" font-size="13">按时间　⌄</text>
+  <text x="161" y="594" fill="#59657c" font-size="12">显示 2 / 2 条计划</text>
+  <rect x="161" y="604" width="350" height="142" rx="18" fill="white" stroke="#e2e6ef"/>
+  <text x="176" y="639" font-size="24" font-weight="500">05:00</text><text x="251" y="632" font-size="14" font-weight="500">晨间空调</text><text x="251" y="653" font-size="11" fill="#59657c">主卧 · 工作日</text>
+  <rect x="434" y="620" width="61" height="34" rx="17" fill="#e3f3ee"/><text x="464" y="641" text-anchor="middle" font-size="11" fill="#145d50">已开启</text>
+  <line x1="177" y1="673" x2="495" y2="673" stroke="#e2e6ef"/>
+  <text x="176" y="711" font-size="24" font-weight="500">22:30</text><text x="251" y="702" font-size="14" font-weight="500">晚间计划</text><text x="251" y="723" font-size="11" fill="#59657c">主卧 · 每天</text>
+  <rect x="434" y="689" width="61" height="34" rx="17" fill="#f0f2fa"/><text x="464" y="710" text-anchor="middle" font-size="11" fill="#59657c">已暂停</text>
+  <text x="336" y="776" text-anchor="middle" font-size="12" fill="#59657c">下方继续显示设备、记录、诊断与备份</text>
+  <!-- Plan detail -->
+  <text x="629" y="137" fill="#4259c5" font-size="15">‹　所有计划</text><text x="979" y="137" text-anchor="end" font-size="26" fill="#4259c5">···</text>
+  <rect x="629" y="162" width="350" height="255" rx="22" fill="url(#hero)"/>
+  <text x="651" y="196" fill="#e5eaff" font-size="15" font-weight="500">晨间空调</text>
+  <text x="648" y="263" font-size="57" font-weight="300" fill="white">05:00</text>
+  <text x="651" y="288" font-size="13" fill="#d1dbff">工作日 · 单次动作 · 已开启</text>
+  <rect x="651" y="305" width="149" height="40" rx="12" fill="#f0f2fa"/><text x="725" y="331" text-anchor="middle" font-size="13">修改时间</text>
+  <rect x="808" y="305" width="149" height="40" rx="12" fill="#f0f2fa"/><text x="882" y="331" text-anchor="middle" font-size="13">高级定时</text>
+  <rect x="651" y="355" width="306" height="44" rx="13" fill="#4259c5"/><text x="804" y="383" text-anchor="middle" font-size="15" fill="white">暂停本计划</text>
+  <rect x="629" y="429" width="350" height="246" rx="18" fill="white" stroke="#e2e6ef"/>
+  <text x="647" y="462" font-size="19" font-weight="600">计划动作</text>
+  <circle cx="658" cy="490" r="8" fill="none" stroke="#8994a8" stroke-width="1.5"/><text x="676" y="496" font-size="14">打开应用并点按</text>
+  <circle cx="658" cy="520" r="8" fill="none" stroke="#4259c5" stroke-width="2"/><circle cx="658" cy="520" r="4" fill="#4259c5"/><text x="676" y="526" font-size="14">直接发红外</text>
+  <text x="647" y="558" font-size="14" font-weight="500">已匹配 · 主卧空调</text>
+  <text x="647" y="581" font-size="13" fill="#59657c">制热 · 26°C · 自动风</text>
+  <rect x="647" y="596" width="314" height="46" rx="13" fill="#4259c5"/><text x="804" y="625" text-anchor="middle" fill="white" font-size="14">调整空调动作</text>
+  <text x="647" y="659" font-size="12" fill="#59657c">需先试发确认设备实际响应</text>
+  <rect x="629" y="687" width="350" height="64" rx="18" fill="white" stroke="#e2e6ef"/>
+  <text x="647" y="714" font-size="17" font-weight="600">循环开机</text><text x="647" y="737" font-size="13" fill="#59657c">未运行</text>
+  <text x="804" y="776" text-anchor="middle" font-size="12" fill="#59657c">下方继续显示测试和运行记录</text>
+</g>
+</svg>
